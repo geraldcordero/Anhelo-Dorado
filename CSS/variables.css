@@ -1,0 +1,18 @@
+/*Variables, Colores, Fuentes, ect.*/
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*Paleta de colores*/
+:root {
+    --Color1: #FFFDF9;
+    --Color2: #FDF5E6;
+    --Color3: #F7C8D2;
+    --Color4: #C9A54B;
+    --Color5: #5A3E2B;
+    --Color6: #A9D6D3;
+    --Color7: #E7B7C3;
+}

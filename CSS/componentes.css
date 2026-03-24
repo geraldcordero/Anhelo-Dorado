@@ -1,0 +1,791 @@
+/*Componentes reutilizables*/
+
+/*Se trabaja con BEM para poder hacer componentes reutilizables y tener mas orden*/
+
+/*Estilo Hero ///////////////////////////////////////////////////////////////////////*/
+.hero {
+    width: 100%;
+    min-height: 55vh;
+    padding: 0vw 4.5vw;
+    padding-top: 16vh;
+    padding-bottom: 16vh;
+    box-shadow: 0px 4px 5px #00000025;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+}
+
+.hero__title {
+    font-family: Dancing Script;
+    font-weight: normal;
+    font-size: 2.5rem;
+    color: var(--Color1);
+}
+
+.hero__text {
+    width: 42vw;
+    font-family:  "Poppins", sans-serif;
+    font-weight: light;
+    font-size: 1rem;
+    color: var(--Color1);
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+}
+
+@media screen and (max-width: 700px) {
+
+    .hero__title {
+        font-size: 2rem;
+    }
+
+    .hero__text {
+        width: 90%;
+        font-size: 1rem;
+        margin-top: 2.5vh;
+        margin-bottom: 2.5vh;
+    }
+
+}
+
+/* Modificadores del Hero*/
+.hero--bg-home {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url(/assets/Bg-Heros/Suspiros.webp);
+}
+
+.hero--bg-about-us {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url(/assets/Bg-Heros/rollos-de-canela.webp);
+}
+
+/*Estilo Botones ///////////////////////////////////////////////////////////////////////*/
+.button {
+    width: fit-content;
+    text-decoration: none;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--Color4);
+    cursor: pointer;
+    transition: ease-out 0.3s;
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.button--centered {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.button--upload {
+    width: 100%;
+    justify-content: center;
+}
+
+.button--margintop {
+    margin-top: 15px;
+}
+
+.button__image {
+    width: 2rem;
+    height: 2rem;
+}
+
+.button__text {
+    font-size: 1rem;
+    color: var(--Color1);
+    font-family:  "Poppins", sans-serif;
+    font-weight: normal;
+}
+
+.button:hover {
+    background-color: var(--Color5);
+    transition: ease-out 0.3s;
+}
+
+.button:active {
+    transition: ease-out 0.3s;
+    scale: 0.9;
+}
+
+/*Estilos Sections ///////////////////////////////////////////////////////////////////////*/
+.section {
+    padding: 20vh 13vw 0vh 13vw;
+}
+
+.section--cta {
+    padding: 20vh 0vw 0vh 0vw;
+}
+
+.section__title {
+    color: var(--Color5);
+    font-family: "DM Serif Display", serif;
+    font-weight: Normal;
+}
+
+/*Para secciones de paginas con hero*/
+.section__title--1 {
+    font-size: 1.2rem;
+    text-align: center;
+    padding-bottom: 20vh;
+}
+
+/*Para secciones de paginas sin hero*/
+.section__title--2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/*Para secciones de cta*/
+.section__title--3 {
+    font-size: 1.2rem;
+    text-align: center;
+    padding-bottom: 5vh;
+}
+
+.section__title--4 {
+    font-size: 1.2rem;
+    padding-bottom: 5vh;
+}
+
+.section__text {
+    color: var(--Color5);
+    font-family:  "Poppins", sans-serif;
+    font-weight: light;
+    font-size: 1rem;
+    padding-bottom: 20vh;
+}
+
+@media screen and (max-width: 700px) {
+
+    .section {
+        padding: 10vh 13vw 0vh 13vw;
+    }
+
+    .section--cta {
+        padding: 10vh 0vw 0vh 0vw;
+    }
+
+    .section__title--1 {
+        padding-bottom: 10vh;
+    }
+
+
+    .section__title--3 {
+        font-size: 1.2rem;
+        text-align: center;
+        padding-bottom: 5vh;
+    }
+
+    .section__title--4 {
+        font-size: 1.2rem;
+        padding-bottom: 5vh;
+    }
+
+    .section__text {
+        color: var(--Color5);
+        font-family:  "Poppins", sans-serif;
+        font-weight: light;
+        font-size: 1rem;
+        padding-bottom: 10vh;
+    }
+
+
+}
+
+
+/*Estilos Cards ///////////////////////////////////////////////////////////////////////*/
+/*Contenedor de las carts para que se coloquen bien*/
+.container-card {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.card {
+    width: 16vw;
+    min-height: 65vh;
+    border-radius: 100px;
+    background-color: var(--Color2);
+    padding: 0.5rem 0.5rem 2rem 0.5rem;
+    position: relative;
+    box-shadow: 2px 4px 10px #00000025;
+}
+
+.card__indicator {
+    width: 8.5vw;
+    height: 8.5vw;
+    background-color: var(--Color5);
+    border-radius: 100px;
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translate(-50%);
+
+    font-family: Dancing Script;
+    font-weight: normal;
+    font-size: 2rem;
+    color: var(--Color1);
+    justify-content: center;
+    padding-top: 2.5vw;
+    box-shadow: 2px 4px 10px #00000045;
+}
+
+.card__line {
+    width: 5px;
+    height: 8vw;
+    background-color: var(--Color4);
+    margin: 80px auto 25px auto;
+}
+
+.card__title {
+    font-family: Dancing Script;
+    font-weight: normal;
+    font-size: 1.5rem;
+    color: var(--Color5);
+    margin-bottom: 1rem;
+}
+
+.card__text {
+    font-family:  "Poppins", sans-serif;
+    font-weight: light;
+    font-size: 0.8rem;
+    max-width: 12vw;
+    margin-right: auto;
+    margin-left: auto;
+
+}
+
+@media screen and (max-width: 700px) {
+
+    .container-card {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        text-align: center;
+        margin-top: 4vh;
+    }
+
+    .card {
+        width: 24vw;
+        min-height: 43vh;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .card__indicator {
+        width: 12.75vw;
+        height: 12.75vw;
+        padding-top: 3vw;
+        position: absolute;
+        top: -25px;
+        left: 50%;
+        transform: translate(-50%);
+    }
+
+    .card__line {
+        width: 4px;
+        height: 12vw;
+    }
+
+    .card__title {
+        font-family: Dancing Script;
+        font-weight: normal;
+        font-size: 1.5rem;
+        color: var(--Color5);
+        margin-bottom: 1rem;
+    }
+
+    .card__text {
+        max-width: 24vw;
+    }
+
+    .margintop {
+        margin-top: 4vh;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .container-card {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        text-align: center;
+        margin-top: 0vh;
+    }
+
+    .card {
+        width: 40vw;
+        min-height: 40vh;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .margintop {
+        margin-top: 8.5vh;
+    }
+
+    .card__indicator {
+        width: 17vw;
+        height: 17vw;
+        padding-top: 4vw;
+        position: absolute;
+        top: -25px;
+        left: 50%;
+        transform: translate(-50%);
+    }
+
+    .card__line {
+        width: 4px;
+        height: 15vw;
+    }
+
+    .card__title {
+        font-family: Dancing Script;
+        font-weight: normal;
+        font-size: 1.5rem;
+        color: var(--Color5);
+        margin-bottom: 1rem;
+    }
+
+    .card__text {
+        max-width: 24vw;
+    }
+
+}
+
+/*Estilos Galeria ///////////////////////////////////////////////////////////////////////*/
+.section__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 16vw);
+    grid-auto-rows: 16vw;
+    gap: 3vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 2px 4px 10px #00000025;
+    transition: ease-out 0.3s;
+
+}
+
+.grid__image:hover {
+    scale: 1.05;
+    transition: ease-out 0.3s;
+    box-shadow: 2px 4px 15px #0000004b;
+}
+
+/*Galeria mini*/
+.section__grid--mini {
+    grid-template-areas: "img1 img2 img2 img3"
+        "img4 img4 img5 img3";
+}
+
+.img1--mini {
+    grid-area: img1;
+}
+
+.img2--mini {
+    grid-area: img2;
+}
+
+.img3--mini {
+    grid-area: img3;
+}
+
+.img4--mini {
+    grid-area: img4;
+}
+
+.img5--mini {
+    grid-area: img5;
+}
+
+@media screen and (max-width: 700px) {
+
+    .section__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 21.33vw);
+        grid-auto-rows: 21.33vw;
+    }
+
+    .section__grid--mini {
+        grid-template-areas: "img1 img2 img2"
+            "img1 img2 img2"
+            "img3 img5 img5"
+            "img3 img5 img5"
+            "img3 img4 img4"
+            "img3 img4 img4";
+    }
+
+}
+
+/*Galeria Grande*/
+
+.section__grid--maxi {
+    grid-template-areas: "img1 img2 img2 img3"
+        "img4 img4 img5 img3"
+        "img6 img7 img8 img8"
+        "img9 img7 img10 img10"
+        "img9 img11 img10 img10"
+        "img12 img12 img13 img13";
+}
+
+.img1 {
+    grid-area: img1;
+}
+
+.img2 {
+    grid-area: img2;
+}
+
+.img3 {
+    grid-area: img3;
+}
+
+.img4 {
+    grid-area: img4;
+}
+
+.img5 {
+    grid-area: img5;
+}
+
+.img6 {
+    grid-area: img6;
+}
+
+.img7 {
+    grid-area: img7;
+}
+
+.img8 {
+    grid-area: img8;
+}
+
+.img9 {
+    grid-area: img9;
+}
+
+.img10 {
+    grid-area: img10;
+}
+
+.img11 {
+    grid-area: img11;
+}
+
+.img12 {
+    grid-area: img12;
+}
+
+.img13 {
+    grid-area: img13;
+}
+
+@media screen and (max-width: 700px) {
+
+    .section__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 21.33vw);
+        grid-auto-rows: 21.33vw;
+    }
+
+    .section__grid--maxi {
+        grid-template-areas: "img1  img2  img2"
+            "img1  img2  img2"
+            "img3  img4  img7"
+            "img3  img4  img7"
+            "img3  img5  img7"
+            "img3  img5  img7"
+            "img8  img8  img9"
+            "img8  img8  img9"
+            "img10 img10 img9"
+            "img10 img10 img9"
+            "img10 img10 img11"
+            "img10 img10 img11"
+            "img13 img13 img6"
+            "img13 img13 img6";
+    }
+
+
+}
+
+/* Reseñas */
+.reviews__carousel {
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+    box-shadow: 2px 4px 10px #00000025;
+    border-radius: 16px;
+}
+
+.reviews__track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.review {
+    min-width: 100%;
+    padding: 40px 24px;
+    text-align: center;
+    background-color: var(--Color2);
+    border-radius: 16px;
+}
+
+.review__avatar {
+    width: 60px;
+    height: 60px;
+    background-color: var(--Color7);
+    color: var(--Color1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 24px;
+}
+
+.review__text {
+    font-family: 'Poppins', sans-serif;
+    color: var(--Color5);
+    margin-bottom: 12px;
+}
+
+.review__name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+    color: var(--Color4);
+    margin-bottom: 12px;
+}
+
+@media (min-width: 768px) {
+    .review {
+        padding: 50px 80px;
+    }
+}
+
+/*Historia del negocio*/
+.container-history {
+    width: 100%;
+    border-radius: 12px;
+    background-color: var(--Color2);
+    padding: 5%;
+    margin-right: auto;
+    margin-left: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 5%;
+    box-shadow: 2px 4px 10px #00000025;
+}
+
+.history__text {
+    width: 45%;
+    font-family:  "Poppins", sans-serif;
+    font-weight: light;
+    font-size: 1rem;
+    color: var(--Color5);
+}
+
+.history__image {
+    width: 45%;
+    border-radius: 12px;
+    box-shadow: 2px 4px 10px #00000025;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 700px) {
+
+    .container-history {
+        flex-direction: column;
+
+    }
+
+    .history__text {
+        width: 100%;
+        margin-bottom: 5%;
+    }
+
+    .history__image {
+        width: 100%;
+    }
+
+}
+
+/*Estilo para pedidos*/
+.grid-form-pedidos {
+    display: grid;
+    grid-template-columns: repeat(2, 32vw);
+    grid-template-areas: "form rec";
+    justify-content: space-between;
+}
+
+.grid-form-contacto {
+    display: grid;
+    grid-template-columns: repeat(2, 32vw);
+    grid-template-areas: "form map"
+        "cta  map";
+    justify-content: space-between;
+}
+
+.form {
+    grid-area: form;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__input {
+    font-family:  "Poppins", sans-serif;
+    font-weight: normal;
+    font-size: 1rem;
+
+    color: var(--Color5);
+    background-color: var(--Color2);
+    border-radius: 12px;
+    border: none;
+
+
+    padding: 0.9rem 0.6rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 2px 4px 10px #00000025;
+}
+
+.form__input--margintop {
+    margin-top: 1.5rem;
+}
+
+.form__input--textarea {
+    min-height: 35vh;
+}
+
+.form__input:focus,
+.form__input--textarea:focus {
+    outline: none;
+    border: 2px solid var(--Color4);
+}
+
+.form__input--radio {
+    accent-color: var(--Color4);
+    /* Cambia el color del círculo cuando está seleccionado */
+    width: 15px;
+    height: 15px;
+}
+
+.rec {
+    height: fit-content;
+    grid-area: rec;
+    color: var(--Color5);
+    background-color: var(--Color2);
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 2px 4px 10px #00000025;
+}
+
+.rec__title {
+    font-family: Dancing Script;
+    font-weight: normal;
+    color: var(--Color4);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.rec__subtitle {
+    color: var(--Color5);
+    font-family: "DM Serif Display", serif;
+    font-weight: Normal;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.rec__text {
+    color: var(--Color5);
+    font-family:  "Poppins", sans-serif;
+    font-weight: light;
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+}
+
+.map {
+    grid-area: map;
+}
+
+.map__iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 2px 4px 10px #00000025;
+}
+
+@media screen and (max-width: 700px) {
+    .grid-form-pedidos {
+
+        grid-template-areas: "rec rec" "form form";
+
+    }
+
+    .marginbutton {
+
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .grid-form-contacto {
+        display: grid;
+        grid-template-columns: repeat(2, 32vw);
+        grid-template-areas: "form form"
+            "map  map"
+            "cta  cta";
+        justify-content: space-between;
+    }
+
+    .map {
+        min-height: 35vh;
+    }
+
+    .section__title {
+        width: 80vw;
+    }
+
+    .section--cta {
+        width: 100%;
+    }
+
+    .button--cta-media {
+        width: 35vw;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .button--cta-media {
+        width: 60vw;
+    }
+}
+
+/*Para ocultar el imput y personalizar el label como un boton*/
+.hide {
+    display: none;
+}
+
+.warning__text{
+        color: var(--Color5);
+        font-family:  "Poppins", sans-serif;
+        font-weight: light;
+        font-size: 1rem;
+        padding-bottom: 10vh;
+        margin-top: 10vh;
+}

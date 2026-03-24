@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- SEO -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Descubre en la galería de Anhelo Dorado nuestras creaciones artesanales: pasteles personalizados y postres hechos con dedicación y cariño.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://anhelo-dorado.netlify.app/galeria">
+    <!-- Si se cambia el dominio se debe cambiar el link-->
+    <title>Galería | Anhelo Dorado</title>
+
+    <!-- Open Graph (Sirve para que al compartir la página, salga una tarjeta atractiva. Lo usa whatsapp, facebook y otras redes -->
+    <meta property="og:title" content="Anhelo Dorado | Pastelería artesanal" />
+    <meta property="og:description"
+        content="Pasteles y postres artesanales hechos con amor en San Ramón de Alajuela. Celebra tus momentos más especiales con nosotros." />
+    <meta property="og:image" content="https://anhelo-dorado.netlify.app/assets/Imagenes/portada-anhelo-dorado.png" />
+    <meta property="og:url" content="https://anhelo-dorado.netlify.app/galeria" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Anhelo Dorado" />
+    <meta property="og:locale" content="es_CR" />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "WebPage", "Bakery", "CollectionPage"],
+        "name": "Anhelo Dorado",
+        "image": "https://anhelo-dorado.netlify.app/assets/Imagenes/portada-anhelo-dorado.png",
+        "@id": "https://anhelo-dorado.netlify.app/",
+        "url": "https://anhelo-dorado.netlify.app/",
+        "telephone": "+506 6106 9812",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Centro de San Ramón",
+            "addressLocality": "San Ramón",
+            "addressRegion": "Alajuela",
+            "postalCode": "20201",
+            "addressCountry": "CR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 10.0872,
+            "longitude": -84.4702
+        },
+        "sameAs": [
+            "https://www.facebook.com/profile.php?id=100063748774275",
+            "https://www.instagram.com/anhelo.dorado/",
+            "https://wa.me/50661069812"
+        ]
+        }
+    </script>
+
+    <!-- Icono de la Pagina -->
+    <link rel="shortcut icon" href="assets/Imagenes/favicon.ico" type="image/x-icon" />
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Hojas de stilos -->
+    <link rel="stylesheet" href="/CSS/variables.css" />
+    <link rel="stylesheet" href="/CSS/base.css" />
+    <link rel="stylesheet" href="/CSS/componentes.css" />
+
+    <!-- Scripts (defer es para que carguen despues de renderizar la pagina)-->
+    <script src="https://kit.fontawesome.com/34c2e8213b.js" crossorigin="anonymous" defer></script>
+    <script src="/JS/script.js" defer></script>
+
+    <!-- CSS de la libreria AOS.JS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ________________________________________________Header________________________________________________ -->
+    <header class="header">
+        <a href="/index.html" class="header__link" aria-label="Anhelo Dorado">
+            <img class="header__logo" src="assets/Imagenes/logo1.png" alt="Logo de Anhelo Dorado" />
+        </a>
+
+        <button id="open" class="header__open" aria-label="Abrir menú de navegación"><i class="fa-solid fa-bars"
+                style="color: #5A3E2B"></i></button>
+
+        <nav id="nav" class="header__nav">
+
+            <button id="close" class="header__close" aria-label="Cerrar menú de navegación"><i class="fa-solid fa-xmark"
+                    style="color: #FDF5E6"></i></button>
+
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a class="header__nav-link" href="/index.html">Inicio</a></li>
+                <li class="header__nav-item"><a class="header__nav-link header__nav-link--pgactual"
+                        href="/galeria.html">Galería</a></li>
+                <li class="header__nav-item"><a class="header__nav-link" href="/contacto.html">Contacto</a></li>
+                <li class="header__nav-item"><a class="header__nav-link" href="/sobre_nosotros.html">Sobre Nosotros</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ________________________________________________Galería________________________________________________ -->
+    <section class="section">
+        <h1 class="section__title section__title-2">Nuestras Creaciones</h1>
+        <p class="section__text">Pasteles, repostería, confitería y detalles únicos para cada ocasión.</p>
+
+        <div class="section__grid section__grid--maxi" data-aos="fade-up">
+            <img src="/assets/Imagenes/9.webp" alt="Caja con cupcakes decorados y galletas rosas para regalo"
+                class="grid__image img1" />
+
+            <img src="/assets/Imagenes/2.webp" alt="" class="grid__image img2" />
+
+            <img src="/assets/Imagenes/4.webp" alt="" class="grid__image img3" />
+
+            <img src="/assets/Imagenes/5.webp" alt="" class="grid__image img4" />
+
+            <img src="/assets/Imagenes/8.webp" alt="" class="grid__image img5" />
+
+            <img src="/assets/Imagenes/7.webp" alt="" class="grid__image img6" />
+
+            <img src="/assets/Imagenes/1.webp"
+                alt="Mini donas rosadas y lilas con perlitas doradas y mariposas comestibles"
+                class="grid__image img7" />
+
+            <img src="/assets/Imagenes/11.webp"
+                alt="Paletas de pastel cubiertas con chocolate blanco y oscuro, decoradas" class="grid__image img8" />
+
+            <img src="/assets/Imagenes/10.webp"
+                alt="Pastel rectangular con cobertura de crema y nueces en envase plástico" class="grid__image img9" />
+
+            <img src="/assets/Imagenes/12.webp" alt="" class="grid__image img10" />
+
+            <img src="/assets/Imagenes/3.webp" alt="" class="grid__image img11" />
+
+            <img src="/assets/Imagenes/11.webp"
+                alt="Paletas de pastel cubiertas con chocolate blanco y oscuro, decoradas" class="grid__image img12" />
+
+            <img src="/assets/Imagenes/6.webp" alt="" class="grid__image img13" />
+
+
+        </div>
+    </section>
+
+    <!-- ________________________________________________CTA________________________________________________ -->
+    <section class="section">
+
+        <h2 class="section__title section__title--3">¿Te gustó algo? Podemos crearlo para ti.</h2>
+        <a data-aos="fade-up" class="button button--centered" target="_blank" rel="noopener noreferrer"
+            href="https://wa.me/50661069812?text=Hola%2C%20quiero%20hacer%20un%20pedido%20con%20Anhelo%20Dorado.%20%C2%BFMe%20podr%C3%ADan%20ayudar%20con%20la%20informaci%C3%B3n%3F">
+            <img class="button__image" src="/assets/Imagenes/icono-whatsApp.svg" alt="Icono WhatsApp" />
+            <span class="button__text"> Haz tu pedido </span>
+        </a>
+
+    </section>
+
+    <!-- JS de la libreria AOS.JS-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    </main>
+
+    <!-- ________________________________________________Footer________________________________________________ -->
+    <footer class="footer">
+        <section class="footer__brand">
+            <a href="/index.html" class="footer__brand-link" aria-label="Anhelo Dorado">
+                <img class="footer__brand-logo" src="assets/Imagenes/logo1.png" alt="Logo de Anhelo Dorado" />
+            </a>
+            <p class="footer__brand-slogan">Elaborado con amor, sueños y <span class="footer__brand-slogan--font">dulces
+                    momentos</span>.</p>
+        </section>
+
+        <nav class="footer__nav">
+            <h3 class="footer__nav-title">Enlaces</h3>
+            <ul class="footer__nav-list">
+                <li class="footer__nav-item"><a class="footer__nav-link" href="/contacto.html">Inicio</a></li>
+                <li class="footer__nav-item footer__nav-item--pgactual"><a
+                        class="footer__nav-link footer__nav-link--pgactual" href="/index.html">Galería</a></li>
+                <li class="footer__nav-item"><a class="footer__nav-link" href="/contacto.html">Contacto</a></li>
+                <li class="footer__nav-item"><a class="footer__nav-link" href="/sobre_nosotros.html">Sobre Nosotros</a>
+                </li>
+            </ul>
+        </nav>
+
+        <section class="footer__contact">
+            <h3 class="footer__contact-title">Contáctanos</h3>
+            <ul class="footer__contact-list">
+                <li class="footer__contact-item">Teléfono: <a class="footer__contact-item--num"
+                        href="tel:+50661069812">+506 6106-9812</a></li>
+                <li class="footer__contact-item">Correo: anhelodorado@gmail.com</li>
+                <li class="footer__contact-item">Ubicación: San Ramón, Alajuela</li>
+            </ul>
+        </section>
+
+        <section class="footer__social">
+            <h3 class="footer__social-title">Redes</h3>
+            <div class="footer__social-container">
+
+                <a class="footer__social-link" target="_blank" rel="noopener noreferrer"
+                    href="https://wa.me/50661069812?text=Hola%2C%20quisiera%20hacer%20una%20consulta."
+                    aria-label="WhatsApp de Anhelo Dorado">
+                    <img class="footer__social-icon" src="/assets/Imagenes/icono-whatsApp.svg"
+                        alt="Icono de WhatsApp" />
+                </a>
+
+                <a class="footer__social-link" target="_blank" rel="noopener noreferrer"
+                    href="https://www.facebook.com/share/1RN3hrHfXZ/" aria-label="Facebook de Anhelo Dorado">
+                    <img class="footer__social-icon" src="/assets/Imagenes/icono-facebook.svg"
+                        alt="Icono de Facebook" />
+                </a>
+
+                <a class="footer__social-link" target="_blank" rel="noopener noreferrer"
+                    href="https://www.instagram.com/anhelo.dorado?utm_source=ig_web_button_share_sheet&igsh=NzF5Yml2Mmk5anFr"
+                    aria-label="Instagram de Anhelo Dorado">
+                    <img class="footer__social-icon" src="/assets/Imagenes/icono-instagram.svg"
+                        alt="Icono de Instagram" />
+                </a>
+
+            </div>
+        </section>
+    </footer>
+
+    <!-- JS de la libreria AOS.JS-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
